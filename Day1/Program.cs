@@ -1,20 +1,15 @@
-﻿namespace Day1;
+﻿using AdventUtilities;
+
+namespace Day1;
 
 class Program
 {
     static void Main(string[] args)
     {
-        string path = Path.Combine(
-            AppContext.BaseDirectory,
-            "input.txt"
-        );
-
-        var input = File.ReadLines(path);
-
+        var input = Utilities.ReadInput("input.txt");
         var map = FrequencyMap(input);
         var top3 = Top3(map);
         var bottom3 = Bottom3(map);
-        
         Console.WriteLine("part 1: " + MultiplyLines(top3));
         Console.WriteLine("part 2: " + MultiplyLines(bottom3));
     }
