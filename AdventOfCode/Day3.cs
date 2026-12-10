@@ -1,6 +1,6 @@
 namespace AdventOfCode;
 
-public class Day3
+public static class Day3
 {
     private class TreeGrid
     {
