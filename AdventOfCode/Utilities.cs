@@ -1,6 +1,6 @@
 ﻿namespace AdventOfCode;
 
-public class Utilities
+public static class Utilities
 {
     
     public static Dictionary<T, int> FrequencyMap<T>(IEnumerable<T> list, IEnumerable<T> initialized) where T : notnull

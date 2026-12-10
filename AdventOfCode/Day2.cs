@@ -1,6 +1,6 @@
 namespace AdventOfCode;
 
-public class Day2
+public static class Day2
 {
     private static List<char> colours = [ 'r', 'o', 'y', 'g', 'b', 'v' ];
     private static Dictionary<(char, char), int> lookupTable()

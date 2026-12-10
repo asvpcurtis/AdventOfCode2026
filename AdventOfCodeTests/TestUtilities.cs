@@ -1,10 +1,10 @@
 namespace AdventOfCodeTests;
 
-public class TestUtilities
+public static class TestUtilities
 {
     public static string[] ReadInput(string filename)
     {
-        string path = Path.Combine(
+        var path = Path.Combine(
             AppContext.BaseDirectory,
             filename
         );
